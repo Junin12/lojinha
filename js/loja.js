@@ -2,6 +2,12 @@
 (async function () {
   const main = $('#conteudo');
   let loja = { nome: 'Loja virtual', whatsapp: '' }, produtos = [], categorias = [], catAtual = '';
+  // Na grade a foto do Drive vem pequena (bem mais rápida no celular); a grande fica para a página da peça.
+  const miniatura = u => {
+    if (!u) return u;
+    if (/^https:\/\/lh3\.googleusercontent\.com\/d\/[\w-]+$/.test(u)) return u + '=w480';
+    return String(u).replace(/([?&]sz=)w\d+/, '$1w480');
+  };
 
   try {
     const cfgLocal = JSON.parse(localStorage.getItem('lojinha_config') || '{}');
@@ -31,7 +37,7 @@
   wa.classList.remove('hidden');
 
   const card = p => `<a class="prod-card" href="?p=${p.id}" data-p="${p.id}">
-    <div class="prod-img" ${bgImg(p.fotos?.[0])}>${p.fotos?.length ? '' : '🛍️'}${p.estoque <= 0 ? '<span class="tag">Esgotado</span>' : ''}</div>
+    <div class="prod-img" ${bgImg(miniatura(p.fotos?.[0]))}>${p.fotos?.length ? '' : '🛍️'}${p.estoque <= 0 ? '<span class="tag">Esgotado</span>' : ''}</div>
     <div class="prod-info"><b>${esc(p.nome)}</b><span class="price">${brl(p.preco)}</span></div></a>`;
 
   const grade = lista => lista.length ? `<div class="prod-grid">${lista.map(card).join('')}</div>` : '<div class="empty">Nenhum produto por aqui ainda.</div>';
