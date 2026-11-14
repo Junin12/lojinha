@@ -94,3 +94,15 @@ js/views/*.js       telas
 js/loja.js          loja virtual
 apps-script/Code.gs backend no Google Apps Script
 ```
+
+<!-- manutencao:inicio -->
+## Manutenção (resumo)
+
+> Resumo para manter o app. Atualizado em 14/11/2026. Visão de todos os apps: https://wiapps.com.br/documentacao/ (com senha).
+
+- **O que faz:** Gestão de loja (relógios, semijoias e roupas) com loja virtual e WhatsApp.
+- **No ar:** https://junin12.github.io/lojinha/ · Cópia no wiapps: https://wiapps.com.br/lojinha/
+- **Rodar no PC:** Abrir index.html.
+- **Publicar:** GitHub Pages; cópia no cPanel pelo wiapps-site.
+- **Chaves e senhas:** URL do Apps Script em `js/config.js`. A **chave de acesso** é colada em Configurações › Banco de dados no Google Drive (fica só no aparelho). Nunca coloque a chave em `js/config.js`. Nunca coloque o valor de uma chave neste arquivo.
+<!-- manutencao:fim -->
