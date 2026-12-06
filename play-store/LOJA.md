@@ -30,7 +30,7 @@ Funciona sem internet. Sem configurar nada, os dados ficam só no aparelho. Se q
 ## Política de privacidade
 https://wiapps.com.br/lojinha/privacidade.html
 
-## Imagens que faltam
-- Ícone 512: `icons/icon-512.png` (pronto).
-- Destaque 1024×500: fazer no Canva com o ícone e "Sua loja no celular".
-- 4 a 8 capturas de celular: Início, Produtos, Venda, Carteira e Loja virtual, com os **dados de exemplo** (Configurações › Carregar dados de exemplo), nunca com clientes reais.
+## Imagens prontas para a ficha
+- `play-store/capturas/`: 6 capturas de celular 1080×1920 (JPEG), feitas com dados de exemplo, nunca com dados reais: 1-inicio.jpg, 2-produtos.jpg, 3-vendas.jpg, 4-carteira.jpg, 5-painel.jpg, 6-loja-virtual.jpg.
+- `play-store/destaque-1024x500.png`: imagem de destaque.
+- Ícone 512: o mesmo PNG do app.
