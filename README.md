@@ -106,3 +106,8 @@ apps-script/Code.gs backend no Google Apps Script
 - **Publicar:** GitHub Pages; cópia no cPanel pelo wiapps-site.
 - **Chaves e senhas:** URL do Apps Script em `js/config.js`. A **chave de acesso** é colada em Configurações › Banco de dados no Google Drive (fica só no aparelho). Nunca coloque a chave em `js/config.js`. Nunca coloque o valor de uma chave neste arquivo.
 <!-- manutencao:fim -->
+
+## Play Store
+- Pacote pronto para virar app Android (TWA) em [`play-store/`](play-store/): `TWA.md` (passo a passo), `LOJA.md` (ficha) e o modelo do `assetlinks.json`.
+- O app funciona sem internet pelo `sw.js`. **Suba a `VERSAO` no `sw.js` a cada mudança publicada**, senão o celular continua com a versão velha.
+- Bibliotecas (Chart.js, jsPDF) e a fonte Poppins ficam no próprio repo (`vendor/` e `fonts/`), sem CDN.

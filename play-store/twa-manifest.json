@@ -1,0 +1,40 @@
+{
+  "packageId": "br.com.wiapps.lojinha",
+  "host": "wiapps.com.br",
+  "name": "Lojinha",
+  "launcherName": "Lojinha",
+  "display": "standalone",
+  "orientation": "default",
+  "themeColor": "#b9466e",
+  "themeColorDark": "#b9466e",
+  "navigationColor": "#faf6f4",
+  "navigationColorDark": "#faf6f4",
+  "navigationDividerColor": "#faf6f4",
+  "navigationDividerColorDark": "#faf6f4",
+  "backgroundColor": "#faf6f4",
+  "enableNotifications": false,
+  "startUrl": "/lojinha/index.html",
+  "iconUrl": "https://wiapps.com.br/lojinha/icons/icon-512.png",
+  "maskableIconUrl": "https://wiapps.com.br/lojinha/icons/icon-maskable-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "android"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://wiapps.com.br/lojinha/index.htmlmanifest.json",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://wiapps.com.br/lojinha/index.html",
+  "minSdkVersion": 21,
+  "orientationLock": false
+}

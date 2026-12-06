@@ -1,12 +1,21 @@
 {
+  "id": "./index.html",
   "name": "Lojinha",
   "short_name": "Lojinha",
-  "description": "Gestão da loja: produtos, clientes, vendas e carteira",
+  "description": "Gestão da loja: produtos, clientes, vendas, carteira e relatórios. Funciona no celular, com ou sem internet.",
+  "lang": "pt-BR",
+  "dir": "ltr",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#faf6f4",
   "theme_color": "#b9466e",
+  "categories": ["business", "finance", "productivity"],
   "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
     { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
   ]
 }

@@ -46,6 +46,7 @@ Views.config = () => {
         <input type="file" id="arqImport" accept=".json,application/json" hidden>
         ${!rem ? `<button class="btn btn-block" id="demo" style="margin-top:10px">✨ ${temDados ? 'Adicionar' : 'Carregar'} dados de exemplo para testar</button>` : ''}
       </div>
+      <p class="muted small" style="text-align:center"><a href="privacidade.html" target="_blank" rel="noopener">Política de privacidade</a></p>
     </div>`;
 
   $('#salvarLoja').onclick = async () => {
